@@ -1,0 +1,21 @@
+শুধু ৩টা কাজ:
+
+১) .env ফাইল খুলুন (নোটপ্যাডে)।
+   BOT_TOKEN=  এর ঠিক পরে BotFather থেকে পাওয়া টোকেন পেস্ট করুন।
+   GEMINI_API_KEY=  এর ঠিক পরে aistudio.google.com থেকে নেওয়া key পেস্ট করুন।
+   PRESET_PASSWORD_KEY আগে থেকেই বসানো আছে — এটা বদলাবেন না, ব্যাকআপ রাখুন।
+   (= চিহ্নের আগে-পরে ফাঁকা জায়গা বা " " দেবেন না)
+
+২) Windows: start.bat ডাবল-ক্লিক। Linux/Mac: bash start.sh
+   কিছু বাকি থাকলে বট নিজেই বাংলায় বলে দেবে কী বাকি।
+
+৩) চ্যানেলে বটকে অ্যাডমিন করুন (Post Messages চালু), গ্রুপে অ্যাডমিন করে /setgroup লিখুন।
+   তারপর বটের ইনবক্সে /check দিন।
+
+বিস্তারিত: START_HERE_BN.md
+
+Preset যোগ করার নিয়ম: PRESET_ADD_BN.md
+কম্বো প্যাকের কমান্ড: COMBO_COMMANDS_BN.txt
+
+হোস্টিংয়ে (Render ইত্যাদি) শুধু ৩টি মান দিলেই চলে: BOT_TOKEN, ADMIN_ID, GEMINI_API_KEY।
+চ্যানেল, bKash/Nagad/WhatsApp নম্বর, অনুমোদিত লিংক ও ZIP-পাসওয়ার্ড key কোডেই ডিফল্ট বসানো আছে।
